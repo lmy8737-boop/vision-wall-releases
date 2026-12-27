@@ -1,0 +1,9 @@
+{
+  "version": "1.0.3",
+  "versionCode": 4,
+  "tag": "v1.0.3",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.0.3/VisionWall-1.0.3.apk",
+  "size": 11999463,
+  "sha256": "86fc71754ba6072a6cf49c7b9a5ab4f58ff0cd1868f623ec4eb6ee05cc8c850f",
+  "notes": "1. 检查更新不再受 GitHub 接口每小时次数限制\n2. 修正本地漫画库的目录识别，不再拼出两层「漫画」\n3. 剧集推送到 NAS 时按剧名建子目录，同名分集不再撞名"
+}
