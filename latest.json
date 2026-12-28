@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "tag": "v1.0.3",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.0.3/VisionWall-1.0.3.apk",
-  "size": 11999463,
-  "sha256": "86fc71754ba6072a6cf49c7b9a5ab4f58ff0cd1868f623ec4eb6ee05cc8c850f",
-  "notes": "1. 检查更新不再受 GitHub 接口每小时次数限制\n2. 修正本地漫画库的目录识别，不再拼出两层「漫画」\n3. 剧集推送到 NAS 时按剧名建子目录，同名分集不再撞名"
+  "version": "1.1.0",
+  "versionCode": 5,
+  "tag": "v1.1.0",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.1.0/VisionWall-1.1.0.apk",
+  "size": 18595414,
+  "sha256": "a8a089a4dbb78c40e63e4b94db85ede5e9d9aeaec14d99478dd6c2f1aca6c9c1",
+  "notes": "1. 全新海报墙与详情页：右侧筛选翼、海报密度三档、片源 2×3 网格、选季选集多选\n2. 漫画阅读器：单页/双页/条漫，日漫右向左，支持 ZIP、CBZ、PDF，可接 Komga 同步进度\n3. 磁力边下边播（仅 arm64 设备）\n4. 整季批量转存与推送按季分目录，识别分卷残缺包；修正补充检索失败时丢结果"
 }
