@@ -1,9 +1,9 @@
 {
-  "version": "1.2.1",
-  "versionCode": 7,
-  "tag": "v1.2.1",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.2.1/VisionWall-1.2.1.apk",
-  "size": 18776618,
-  "sha256": "5fb6f6bf1bee88494887db62a98c3ccf5a163e0285fc6006722dc3a492266b9a",
-  "notes": "1. 搜漫默认只转存漫画；分享里夹带动画时可一键「只选漫画 / 只选动画 / 全选」\n2. 动画混打包排到纯漫画包之后，并标注「含动画」\n3. 漫画搜索覆盖更广：同时查「片名」和「片名 漫画」，并增加漫画磁力源\n4. 「阿拉雷」等别名可以搜到了"
+  "version": "1.2.2",
+  "versionCode": 8,
+  "tag": "v1.2.2",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.2.2/VisionWall-1.2.2.apk",
+  "size": 18799954,
+  "sha256": "3f7fdcba6d834bf442c052cb635b0a17b1a6787dbab1738638448f065539233d",
+  "notes": "1. 搜漫优先读取漫画目录，动画单独显示和入库，超大分享可按目录浏览。\n2. 按版本、格式或卷号选卷，下载前显示数量、大小和目标库。\n3. 新增经典漫画别名与纯漫画筛选。\n4. 移除内置局域网地址，已保存的配置保留。曾使用默认地址时，请在设置中填写自己的服务地址。"
 }
