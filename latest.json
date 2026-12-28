@@ -1,9 +1,9 @@
 {
-  "version": "1.2.0",
-  "versionCode": 6,
-  "tag": "v1.2.0",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.2.0/VisionWall-1.2.0.apk",
-  "size": 18768766,
-  "sha256": "15607d56fd2b1229e2b3ed45c02ef7bcd0a86ea995708c686648c3f6a9a1fecb",
-  "notes": "1. 漫画页分四个来源：本地、Komga、NAS、搜漫\n2. Komga：多服务器一键切换、继续阅读/待读/合集/书单、离线下载、进度双向同步\n3. 双击放大默认关闭，点一下立刻翻页\n4. 阅读器新增点击区域、预加载档位、切白边、背景、过渡动画、缩略图跳页"
+  "version": "1.2.1",
+  "versionCode": 7,
+  "tag": "v1.2.1",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.2.1/VisionWall-1.2.1.apk",
+  "size": 18776618,
+  "sha256": "5fb6f6bf1bee88494887db62a98c3ccf5a163e0285fc6006722dc3a492266b9a",
+  "notes": "1. 搜漫默认只转存漫画；分享里夹带动画时可一键「只选漫画 / 只选动画 / 全选」\n2. 动画混打包排到纯漫画包之后，并标注「含动画」\n3. 漫画搜索覆盖更广：同时查「片名」和「片名 漫画」，并增加漫画磁力源\n4. 「阿拉雷」等别名可以搜到了"
 }
