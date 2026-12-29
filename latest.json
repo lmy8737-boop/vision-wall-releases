@@ -1,9 +1,9 @@
 {
-  "version": "1.6.5",
-  "versionCode": 17,
-  "tag": "v1.6.5",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.5/VisionWall-1.6.5.apk",
-  "size": 25908607,
-  "sha256": "d0198cec758550ccd96e682b5ca11eda9a466426fd7bee98fc71658e06544840",
-  "notes": "1. 连接 NAS 后台不用再输地址和配对码。平板连着家里 Wi-Fi 时自动申请，在后台网页点「允许」后自动切换。\n2. 找不到时可在「设置 → 后台」点「查找家里的 NAS」。\n3. NAS 连不上时可以重试，或点「先用原来的后台」。\n4. 重复下载提示会写明片名，并能直接定位到原来的任务。\n没有部署配套后台的用户不受影响。"
+  "version": "1.6.7",
+  "versionCode": 19,
+  "tag": "v1.6.7",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.7/VisionWall-1.6.7.apk",
+  "size": 25961015,
+  "sha256": "6cb3819589aeab64e0099d59653be430606ac4cb8157427d3dd9e33bdfe2df42",
+  "notes": "1. 点海报先看影片介绍，导演、编剧和演员都能点进去看作品，也能收藏影片和影人。\n2. 可以自动挑好一个版本，点「下载到 NAS」直接下，也可以自己挑资源。\n3. 后台允许的任务可以「停止并删除」，再重新找资源。磁力下载过慢时会提示换资源。\n4. 新增动画、纪录片、演唱会、体育分类和筛选。搜赛事名称会直接列出资源。\n没有部署配套后台的用户不受影响。"
 }
