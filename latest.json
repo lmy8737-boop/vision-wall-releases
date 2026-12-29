@@ -1,9 +1,9 @@
 {
-  "version": "1.5.1",
-  "versionCode": 11,
-  "tag": "v1.5.1",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.5.1/VisionWall-1.5.1.apk",
-  "size": 25671434,
-  "sha256": "e8b267a70cfaa3339759fc86e8163f8a9d3cf20fa9bcc54b1679db2f729af2cf",
-  "notes": "1. 搜片优先显示片名或原名精确匹配的正片，过滤短剧、电子书、食谱和纯音轨，保留蓝光 FLAC 及附花絮原盘。\n2. 夸克电影目录排除已知时长不足 40 分钟的视频，剧集不受影响。\n3. 改进华语电影的英文磁力检索和剧集原名匹配。API Bay 按 IMDb ID 无结果时自动补查片名。\n4. 局域网 PanSou 检索超时下限提高到 20 秒。片源区显示节点状态、耗时和筛选数量，补查失败时保留主查询结果。"
+  "version": "1.6.4",
+  "versionCode": 16,
+  "tag": "v1.6.4",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.4/VisionWall-1.6.4.apk",
+  "size": 25887011,
+  "sha256": "1656e16a92aeef38bd5c965fb52e0a7acbc977cfab88ba6c9d904fdd85632adf",
+  "notes": "1. 新增可选的 NAS 后台，在「设置 → 后台」切换，需自己部署配套后台并在局域网配对。默认仍是原有后台，原有登录和下载记录不变。\n2. NAS 后台支持片源边查边出、跨季选集、整季下载、追更提醒、任务暂停与重试、漫画书库与进度同步。\n3. 使用 NAS 后台播放原画时，临时断网后自动重连，退出后可从上次位置继续。\n4. NAS 后台判断可能重复下载时先提醒，确认后才提交。"
 }
