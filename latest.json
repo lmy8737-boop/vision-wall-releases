@@ -1,9 +1,9 @@
 {
-  "version": "1.6.4",
-  "versionCode": 16,
-  "tag": "v1.6.4",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.4/VisionWall-1.6.4.apk",
-  "size": 25887011,
-  "sha256": "1656e16a92aeef38bd5c965fb52e0a7acbc977cfab88ba6c9d904fdd85632adf",
-  "notes": "1. 新增可选的 NAS 后台，在「设置 → 后台」切换，需自己部署配套后台并在局域网配对。默认仍是原有后台，原有登录和下载记录不变。\n2. NAS 后台支持片源边查边出、跨季选集、整季下载、追更提醒、任务暂停与重试、漫画书库与进度同步。\n3. 使用 NAS 后台播放原画时，临时断网后自动重连，退出后可从上次位置继续。\n4. NAS 后台判断可能重复下载时先提醒，确认后才提交。"
+  "version": "1.6.5",
+  "versionCode": 17,
+  "tag": "v1.6.5",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.5/VisionWall-1.6.5.apk",
+  "size": 25908607,
+  "sha256": "d0198cec758550ccd96e682b5ca11eda9a466426fd7bee98fc71658e06544840",
+  "notes": "1. 连接 NAS 后台不用再输地址和配对码。平板连着家里 Wi-Fi 时自动申请，在后台网页点「允许」后自动切换。\n2. 找不到时可在「设置 → 后台」点「查找家里的 NAS」。\n3. NAS 连不上时可以重试，或点「先用原来的后台」。\n4. 重复下载提示会写明片名，并能直接定位到原来的任务。\n没有部署配套后台的用户不受影响。"
 }
