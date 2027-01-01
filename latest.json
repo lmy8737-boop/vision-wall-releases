@@ -1,9 +1,9 @@
 {
-  "version": "1.6.9",
-  "versionCode": 21,
-  "tag": "v1.6.9",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.9/VisionWall-1.6.9.apk",
-  "size": 26025455,
-  "sha256": "92b44b61d00b212904d958e048ea8184d692c24f53d564d8ea6f95294c18aadb",
-  "notes": "1. 应用正式更名为 Vision Base（原 Vision Wall，覆盖安装保留全部数据与设置）。\n2. 设置页新增仅机主可见的「私人空间」入口，可配置并直达独立中台网页。\n没有部署配套后台的用户不受影响。"
+  "version": "1.8.0",
+  "versionCode": 23,
+  "tag": "v1.8.0",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.8.0/VisionWall-1.8.0.apk",
+  "size": 26412466,
+  "sha256": "739351764a27667a097c19c211cf17c7443aa6fb60bb1aa67c375c3c050fe002",
+  "notes": "1. 电影、剧集分栏，更新推荐、收藏、手动选源和下载任务。\n2. 内置播放器支持选季选集、观看进度、字幕和清晰度切换。家庭网络优先匹配 NAS 原片。\n3. 支持自动选择家庭或公网线路，机主可在设置中打开私人空间。保留原漫画阅读体验。\n家庭原片播放和部分选集功能需要配套后台。私人空间需要支持多配置的 Android System WebView，部分站点可能需要验证。"
 }
