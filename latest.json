@@ -1,9 +1,9 @@
 {
-  "version": "1.6.8",
-  "versionCode": 20,
-  "tag": "v1.6.8",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.8/VisionWall-1.6.8.apk",
-  "size": 26018883,
-  "sha256": "26a69983ab624a15b287880956dc42b233999347a11ae3f60c4be9a77089f5fa",
-  "notes": "1. 任务页重做：按进行中、要处理、已完成筛选，点开能看到走到哪一步、画质、大小和存放位置。\n2. 出问题的任务会说明原因，可以直接换资源、重试或删除，漫画任务也能删了。\n3. 支持多选批量暂停、停止并删除，一键清空已完成记录。\n4. 自动推荐会先核对资源能不能用，点下载或播放时如果刚好失效，会自动换下一份。\n没有部署配套后台的用户不受影响。"
+  "version": "1.6.9",
+  "versionCode": 21,
+  "tag": "v1.6.9",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.6.9/VisionWall-1.6.9.apk",
+  "size": 26025455,
+  "sha256": "92b44b61d00b212904d958e048ea8184d692c24f53d564d8ea6f95294c18aadb",
+  "notes": "1. 应用正式更名为 Vision Base（原 Vision Wall，覆盖安装保留全部数据与设置）。\n2. 设置页新增仅机主可见的「私人空间」入口，可配置并直达独立中台网页。\n没有部署配套后台的用户不受影响。"
 }
