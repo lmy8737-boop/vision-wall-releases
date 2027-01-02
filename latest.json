@@ -1,9 +1,9 @@
 {
-  "version": "1.9.1",
-  "versionCode": 26,
-  "tag": "v1.9.1",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.9.1/VisionWall-1.9.1.apk",
-  "size": 26693747,
-  "sha256": "db8bdd44274b524c495de52a6fadca58d1f562d8a02baba865a59073f3863f2b",
-  "notes": "私人空间支持原生站点浏览和应用内播放，优化设备授权管理、隐私保护与返回体验。部分站点仍需本人验证。"
+  "version": "1.9.2",
+  "versionCode": 27,
+  "tag": "v1.9.2",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.9.2/VisionWall-1.9.2.apk",
+  "size": 26728595,
+  "sha256": "fa14b2277a7c08e037f446b1073ba4d10c5507dffa2dcfb25c8b8e22146c180a",
+  "notes": "私人空间新增起播检测，直连视频长时间无画面时自动尝试同一作品的备用线路。保留手动选线和观看进度，改善站点筛选与播放恢复。"
 }
