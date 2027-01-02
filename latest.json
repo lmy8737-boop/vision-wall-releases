@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "versionCode": 23,
-  "tag": "v1.8.0",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.8.0/VisionWall-1.8.0.apk",
-  "size": 26412466,
-  "sha256": "739351764a27667a097c19c211cf17c7443aa6fb60bb1aa67c375c3c050fe002",
-  "notes": "1. 电影、剧集分栏，更新推荐、收藏、手动选源和下载任务。\n2. 内置播放器支持选季选集、观看进度、字幕和清晰度切换。家庭网络优先匹配 NAS 原片。\n3. 支持自动选择家庭或公网线路，机主可在设置中打开私人空间。保留原漫画阅读体验。\n家庭原片播放和部分选集功能需要配套后台。私人空间需要支持多配置的 Android System WebView，部分站点可能需要验证。"
+  "version": "1.9.0",
+  "versionCode": 25,
+  "tag": "v1.9.0",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.9.0/VisionWall-1.9.0.apk",
+  "size": 26557843,
+  "sha256": "5ff16b6ee6fd0ec7108d98cc41afd1d9dc56480238fccd3cf179371c6047f966",
+  "notes": "1. 电影、剧集、收藏、选集、选源和任务与 Vision Base 网页版共用界面。\n2. 详情页直达内置播放器，支持 NAS、夸克和家庭磁力边下边播。画质、字幕和可用线路取决于片源、权限及后台配置。\n3. 漫画支持选卷、双页和续读，本机文件请从本地漫画库的离线书架进入。\n4. 默认优先家庭直连。应用更新、设备连接和私人空间入口在设置 → 设备与更新中。"
 }
