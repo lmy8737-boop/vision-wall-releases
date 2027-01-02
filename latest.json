@@ -1,9 +1,9 @@
 {
-  "version": "1.9.2",
-  "versionCode": 27,
-  "tag": "v1.9.2",
-  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.9.2/VisionWall-1.9.2.apk",
-  "size": 26728595,
-  "sha256": "fa14b2277a7c08e037f446b1073ba4d10c5507dffa2dcfb25c8b8e22146c180a",
-  "notes": "私人空间新增起播检测，直连视频长时间无画面时自动尝试同一作品的备用线路。保留手动选线和观看进度，改善站点筛选与播放恢复。"
+  "version": "1.9.3",
+  "versionCode": 28,
+  "tag": "v1.9.3",
+  "url": "https://github.com/lmy8737-boop/vision-wall-releases/releases/download/v1.9.3/VisionWall-1.9.3.apk",
+  "size": 26738491,
+  "sha256": "93bb9b73b2cde06b34a88bc2141c2a0b3e32969acee26868a3a508a55c5afe50",
+  "notes": "改进内置播放器的断线恢复、转码定位、播放结束和返回操作。保留双击、滑动及长按倍速手势。"
 }
